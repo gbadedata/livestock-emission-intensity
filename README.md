@@ -85,7 +85,7 @@ jupyter notebook livestock_emission_intensity_analysis.ipynb
 
 ## Limitations
 
-- **Different system boundary** from Projects 1–2 (farm-gate vs full LCA) - absolute numbers not comparable; the spread is the point.
+- **Different system boundary** from Projects 1-2 (farm-gate vs full LCA) - absolute numbers not comparable; the spread is the point.
 - **Between-country, not within-country** - farm-level variation is finer still and not in any public dataset.
 - **Substantial-producer filter** excludes tiny producers; clusters/PCA are illustrative.
 - **High intensity ≠ bad** - extensive systems deliver other values this analysis doesn't weigh.
